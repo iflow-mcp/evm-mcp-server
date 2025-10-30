@@ -1,5 +1,5 @@
 {
-  "name": "@mcpdotdirect/evm-mcp-server",
+  "name": "@iflow-mcp/evm-mcp-server",
   "module": "src/index.ts",
   "type": "module",
   "version": "1.2.0",
